@@ -1,11 +1,11 @@
 # PRODUCTION BOARD
 
-*Generated 2026-12-01 by `tools/production_board.py` from `production_queue.jsonl`. **Never hand-edit — re-run the generator.** Doctrine: `PRODUCTION_PLAN.md`.*
+*Generated 2026-12-08 by `tools/production_board.py` from `production_queue.jsonl`. **Never hand-edit — re-run the generator.** Doctrine: `PRODUCTION_PLAN.md`.*
 
-**RUNWAY: 11.0 weeks** — healthy  
-*(target 6w · floor 3w · 11 piece(s) at stage ≥ PREVIEWED ÷ 1/week)*
+**RUNWAY: 10.0 weeks** — healthy  
+*(target 6w · floor 3w · 10 piece(s) at stage ≥ PREVIEWED ÷ 1/week)*
 
-24 in the pipeline · 9 published · cadence Tuesday only, hard cap 1 per 7 days
+23 in the pipeline · 10 published · cadence Tuesday only, hard cap 1 per 7 days
 
 *Two lines (`PRODUCTION_PLAN` §3): the **content line** above and below; the **patch line** (0 open, 0 racked) runs outside that cadence — see its own section.*
 
@@ -13,7 +13,7 @@
 
 *RULED and PREVIEWED cover the bytes he saw (`approved_blobs`). These files changed after that, so the piece holds no slot until he rules and previews it again (`PRODUCTION_PLAN` §2: never inherited from a previous yes). A **live** piece listed here means the site no longer serves what he approved.*
 
-- **live** Site patch - Title Case every published heading (D21): lessons/index.html (approved 0b478c9a58de, now 71c47113abdd)
+- **live** Site patch - Title Case every published heading (D21): lessons/index.html (approved 0b478c9a58de, now 464b36f3dba6)
 
 ## Redraft owed — Daniel sent these back
 
@@ -33,7 +33,6 @@
 
 | slot | piece | review by | note |
 |---|---|---|---|
-| **2026-12-08** Tue | A Convention Without Enforcement Is a Preference | 2026-12-01 |  |
 | **2026-12-15** Tue | The Tripod - three kinds of checking | 2026-12-08 |  |
 | **2026-12-22** Tue | The Second Oracle - green proves you met your criteria | 2026-12-15 |  |
 | **2026-12-29** Tue | Ask What It Optimised For - archaeology before inheritance | 2026-12-22 |  |
@@ -45,6 +44,7 @@
 | **2027-02-09** Tue | Grade Each Leg Only on the Axis It Can Carry | 2027-02-02 |  |
 | **2027-02-16** Tue | The Law Writer's Own Laws | 2027-02-09 |  |
 | **2027-02-23** Tue | — *(skip)* — | — | no eligible piece - SLOT SKIPS (recorded, not backfilled) |
+| **2027-03-02** Tue | — *(skip)* — | — | no eligible piece - SLOT SKIPS (recorded, not backfilled) |
 
 ## The patch line
 
@@ -79,8 +79,7 @@
 
 **RULED** (DANIEL) — 0
 
-**PREVIEWED** (DANIEL) — 11
-  - A Convention Without Enforcement Is a Preference · source: `Knowledge_Base/Teaching/Module_15_A_Convention_Without_Enforcement.md`
+**PREVIEWED** (DANIEL) — 10
   - The Tripod - three kinds of checking · source: `Knowledge_Base/Teaching/Module_11_The_Tripod.md`
   - The Second Oracle - green proves you met your criteria · source: `Knowledge_Base/Teaching/Module_13_The_Second_Oracle.md`
   - Ask What It Optimised For - archaeology before inheritance · source: `Knowledge_Base/Teaching/Module_14_Ask_What_It_Optimised_For.md`

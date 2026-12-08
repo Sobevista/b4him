@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Convention Without Enforcement Is a Preference · Lessons · Beacon Ministries</title>
+<meta name="description" content="A shared rule that nothing checks is a preference. Ship every shared contract with the checker that fails when a member skips it — in the same change.">
+
+<meta property="og:title" content="A Convention Without Enforcement Is a Preference">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://b4him.com/lessons/convention-without-enforcement/">
+<meta property="og:description" content="A shared rule that nothing checks is a preference. Ship every shared contract with the checker that fails when a member skips it — in the same change.">
+<meta property="og:site_name" content="Beacon Ministries">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/lesson.css">
+<style>
+  /* the invariant — a structural row, not a closing remark (DECISIONS D18).
+     Page-local, the same block the n8n track uses; every colour comes from the site's token table. */
+  .invariant{
+    margin:2.4rem 0 0; padding:1.2rem 1.4rem; background:var(--navy-900);
+    border-left:2px solid var(--gold); max-width:44rem;
+  }
+  .invariant .label{
+    font-family:var(--sans); font-size:.66rem; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--gold); margin:0 0 .7rem;
+  }
+  .invariant p.rule{
+    margin:0 0 .9rem; font-size:1.14rem; line-height:1.55; color:var(--gold-bright);
+    font-style:italic;
+  }
+  .invariant p.why{margin:0; color:var(--muted); line-height:1.62; font-size:.98rem}
+  .invariant p.why strong{color:var(--ink); font-weight:400}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+   <a class="brand" href="/" aria-label="Beacon Ministries — home">
+    <img class="mark" src="/assets/logo.png" alt="" width="30" height="30" style="border-radius:50%" aria-hidden="true">
+    <span class="wordmark">Beacon Ministries</span>
+   </a>
+    <nav aria-label="Main">
+      <a href="/lessons/" aria-current="page">Lessons</a>
+      <a href="/games/">Games</a>
+      <a href="/videos/">Videos</a>
+      <a href="/writing/">Writing</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about/">About</a>
+    </nav>
+  </header>
+
+  <section class="lesson-hero">
+    <p class="label"><a href="/lessons/" style="color:var(--gold);text-decoration:none">The Unattended Machine</a> · Lesson 2</p>
+    <h1>A Convention Without Enforcement Is a Preference</h1>
+    <div class="can-do">
+      <p><strong>What you'll be able to do:</strong> spot every place a shared contract (a rule that
+      several things are all supposed to follow) exists only as words — a convention, a checklist item,
+      a TODO (a "do this later" note) — and give it teeth: a check that FAILS when a member doesn't
+      comply, so the contract holds without anyone remembering it. The rule underneath it all, the
+      invariant (the one thing that has to stay true no matter what), is right below.</p>
+    </div>
+  </section>
+
+  <div class="lesson">
+
+    <div class="invariant">
+      <p class="label">The invariant</p>
+      <p class="rule">When you introduce a shared contract, introduce the thing that fails when a
+      member skips it, in the same change.</p>
+      <p class="why"><strong>Why it matters:</strong> writing a gap down discharges the
+      <em>feeling</em> of handling it without the handling. A contract and its checker are one
+      deliverable, not two — and the checker, once built, immediately finds violations the
+      convention's own author can't see.</p>
+    </div>
+
+    <h2>Choose your door</h2>
+    <ul class="doors">
+      <li><strong>Builder</strong> — Builder Track: write a ten-line checker for one convention you share.</li>
+      <li><strong>Architect</strong> — Architect Track: why documenting a gap discharges the feeling without the fix.</li>
+      <li><strong>Translator</strong> — Bridge below.</li>
+      <li><strong>Validator</strong> — Gates at the bottom.</li>
+    </ul>
+
+    <h2>The story this comes from</h2>
+    <p>I've been building an <a href="/games/">arcade</a> with my AI, one game at a time, set up like
+    a ladder: each game is a rung, one step up from the one before. Along the way my arcade
+    project introduced a shared high-score protocol, an agreement that every game rung was supposed to carry
+    the leaderboard. Rung 3 got it. Rung 2 didn't. And here's the part that stings: <strong>the gap
+    was known, written down as a TODO inside the shared tool's own source file, and shipped past
+    anyway.</strong> The AI that wrote the code wrote the TODO and moved on. The reviewer read the code
+    and moved on. My verdict, when I saw it: <em>"I feel we both missed it and the processes shouldn't
+    have allowed us to."</em></p>
+    <p>I still think that was right, and the mechanism is worth naming exactly: <strong>writing the
+    gap down discharged the <em>feeling</em> of handling it without the handling.</strong> The TODO
+    worked like absolution, not like a fix. Attention had been paid; nothing had changed.</p>
+    <p>The fix took an hour: a conformance checker (a little script that checks every game is keeping
+    the agreement) that walks every rung and <strong>FAILS on any rung missing a shared
+    contract</strong> — leaderboard, pause, touch controls, the sim hook (the plug-in point my test
+    bots use to play the games). On its very first run it caught real drift, things that had quietly
+    slipped out of line, that the AI didn't know about, in the AI's own work. That is the pattern's
+    whole signature: a convention with no enforcement is a preference, and the enforcement, once
+    built, immediately finds violations the convention's own author can't see.</p>
+    <p>I'm telling you this one because the TODO looked responsible. It looked like someone was on
+    it. That's exactly how it got past both of us.</p>
+    <p>The law, in one line — <strong>when you introduce a shared contract, you must introduce the
+    thing that fails when a member doesn't implement it.</strong> Same change, same day. A contract
+    and its checker are one deliverable, not two.</p>
+
+    <h2>Translator Bridge</h2>
+    <p>Here's how I'd picture it if you've never written a line of code: a building code with no
+    inspector. The code book can be thorough, current, and unanimously
+    agreed — and the wiring in half the buildings will still be wrong, because a rule that nobody's
+    job is to check is a rule that compliance is free to skip. The inspection is what makes the code
+    real; before the inspector exists, the code is a shared aspiration.</p>
+    <div class="analogy">
+      <p><strong>Where the analogy ends:</strong> a city inspector is expensive, annual, and samples.
+      This inspector is a script — free, instant, and total: every member, every contract, every run.
+      There is no economic excuse to skip building it. And unlike the city, the first inspection in my
+      arcade caught the <em>code author's own building</em> — which is not an embarrassment but the proof it
+      works: <a href="/lessons/the-witness/">The Honest Machine's Lesson 5</a> law again, nobody
+      grades their own work, including compliance with their own conventions.</p>
+    </div>
+
+    <h2>Builder Track <span style="font-family:var(--sans);font-size:.7rem;letter-spacing:.1em;color:var(--muted)">(DO FIRST)</span></h2>
+    <ol>
+      <li>Find one convention shared across several things you maintain — every project has a README, every file carries a date header, every backup has a restore test, every game has a leaderboard.</li>
+      <li>List the members. Check each by hand, once. (Prediction: at least one is out of compliance right now. In my arcade, the AI's own drift turned up on the first run.)</li>
+      <li>Write the dumbest possible checker — ten lines that walk the members and FAIL loudly on any missing the contract. No scoring, no warnings: pass or fail. (<strong>Progress over perfection.</strong> Ten ugly lines that run beat a beautiful checker you never get around to.)</li>
+      <li>Attach it to something that already runs (<a href="/lessons/law-you-cant-feel/">The Honest Machine's Lesson 4</a> law: bind it to a pipe — CI, the automatic checks that run every time code changes; a wrap-up ritual; a scheduled task — never to memory).</li>
+      <li>From now on, when you add a contract, add its checker in the same change. If you catch yourself writing "TODO: add X to the others" — that sentence IS the trigger. The TODO is the checker's requirements line, not its substitute.</li>
+    </ol>
+
+    <h2>Architect Track <span style="font-family:var(--sans);font-size:.7rem;letter-spacing:.1em;color:var(--muted)">(MODEL FIRST)</span></h2>
+    <ol>
+      <li><strong><a href="/lessons/law-you-cant-feel/">The Law You Can't Feel</a> named the single-system case:</strong> a rule you remember to apply is a memory; a rule the machine applies is a law. This lesson is the <em>N-member</em> case, where any number of things share one rule — a contract across games, repos (project folders), docs, or people — and it fails differently: each member's author assumes the convention is someone else's to uphold, and no single view shows the drift.</li>
+      <li><strong>Documentation is not a smaller version of enforcement — it is a different thing entirely.</strong> A TODO records intent; enforcement constrains outcomes. The trap is psychological: recording intent <em>feels</em> like progress, and that feeling is precisely what lets the gap ship. Two competent readers passed the written gap on the same day.</li>
+      <li><strong>The checker must FAIL, not report.</strong> A conformance report that prints warnings is a preference with a newsletter. A plain red light, fail and nothing else, stops the line; prose gets skimmed. (<a href="/lessons/flagged-not-scored/">The Honest Machine's Lesson 2</a> flag law still applies inside the failure: the red should say exactly which member, which contract.)</li>
+      <li><strong>First-run discovery is the norm, not a surprise.</strong> Every conformance checker built in my system's history found existing drift on its first run — because the drift accumulated during exactly the period when the convention was words. Budget for it: the checker's first run is an audit, not a formality.</li>
+    </ol>
+
+    <h2>Validator Gates</h2>
+    <ol class="gates">
+      <li><strong>Gate 1:</strong> The TODO was accurate, visible, and in the right file. Why did it still fail?</li>
+      <li><strong>Gate 2:</strong> What distinguishes this lesson's law from The Law You Can't Feel, and what new failure appears only in the N-member case?</li>
+      <li><strong>Gate 3:</strong> Why must the checker fail rather than warn?</li>
+      <li><strong>Gate 4:</strong> The checker caught its own author's drift on run one. Which earlier lesson predicted exactly that, and why is it the expected case?</li>
+      <li><strong>Gate 5 (own words):</strong> name one shared contract in your life that is currently a preference, and describe its ten-line inspector.</li>
+    </ol>
+
+    <div class="complete">
+      <p><strong>Lesson complete</strong> — you can now hear "we agreed everything gets X" and
+      immediately ask the only question that matters: <em>what fails if one doesn't?</em></p>
+    </div>
+
+    <nav class="pager">
+      <span style="color:var(--muted)">← Lesson 1: Silence Is Not a Grade</span>
+      <span class="spacer"></span>
+      <span style="color:var(--muted)">Lesson 3: The Tripod →</span>
+    </nav>
+
+  </div>
+
+  <footer>
+    <span>Beacon Ministries · b4him.com</span>
+    <span>Built in the open. Fumbling included.</span>
+  </footer>
+
+</div>
+</body>
+</html>
