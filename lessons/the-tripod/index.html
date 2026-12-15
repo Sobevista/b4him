@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Tripod · Lessons · Beacon Ministries</title>
+<meta name="description" content="Author, independent reviewer, machine: three kinds of checking that fail differently. Findings that carry their evidence are why the tower of reviewers stops at three.">
+
+<meta property="og:title" content="The Tripod: Why Three Kinds of Checking, and Why the Regress Stops There">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://b4him.com/lessons/the-tripod/">
+<meta property="og:description" content="Author, independent reviewer, machine: three kinds of checking that fail differently. Findings that carry their evidence are why the tower of reviewers stops at three.">
+<meta property="og:site_name" content="Beacon Ministries">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/lesson.css">
+<style>
+  /* the invariant — a structural row, not a closing remark (DECISIONS D18).
+     Page-local, the same block the n8n track uses; every colour comes from the site's token table. */
+  .invariant{
+    margin:2.4rem 0 0; padding:1.2rem 1.4rem; background:var(--navy-900);
+    border-left:2px solid var(--gold); max-width:44rem;
+  }
+  .invariant .label{
+    font-family:var(--sans); font-size:.66rem; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--gold); margin:0 0 .7rem;
+  }
+  .invariant p.rule{
+    margin:0 0 .9rem; font-size:1.14rem; line-height:1.55; color:var(--gold-bright);
+    font-style:italic;
+  }
+  .invariant p.why{margin:0; color:var(--muted); line-height:1.62; font-size:.98rem}
+  .invariant p.why strong{color:var(--ink); font-weight:400}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+   <a class="brand" href="/" aria-label="Beacon Ministries — home">
+    <img class="mark" src="/assets/logo.png" alt="" width="30" height="30" style="border-radius:50%" aria-hidden="true">
+    <span class="wordmark">Beacon Ministries</span>
+   </a>
+    <nav aria-label="Main">
+      <a href="/lessons/" aria-current="page">Lessons</a>
+      <a href="/games/">Games</a>
+      <a href="/videos/">Videos</a>
+      <a href="/writing/">Writing</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about/">About</a>
+    </nav>
+  </header>
+
+  <section class="lesson-hero">
+    <p class="label"><a href="/lessons/" style="color:var(--gold);text-decoration:none">The Unattended Machine</a> · Lesson 3</p>
+    <h1>The Tripod: Why Three Kinds of Checking, and Why the Regress Stops There</h1>
+    <div class="can-do">
+      <p><strong>What you'll be able to do:</strong> structure any verification so that no single
+      mind's blind spots can survive it, and stop the regress (the endless "and who checks the
+      checker?" tower) at three. Concretely: name the three legs (three different kinds of checker,
+      like the three legs of a camera tripod), check that each fails differently, and know when to
+      STOP adding reviewers (and why stopping is safe, not lazy). The rule underneath it all, the invariant (the one thing that
+      has to stay true no matter what), is right below.</p>
+    </div>
+  </section>
+
+  <div class="lesson">
+
+    <div class="invariant">
+      <p class="label">The invariant</p>
+      <p class="rule">Three kinds of checking fail differently. A finding that carries its evidence
+      stops the need for a fourth.</p>
+      <p class="why"><strong>Why it matters:</strong> the author, an independent reviewer and a
+      machine each miss different things, so together they leave no axis to wobble around. And
+      because verifying evidence is far cheaper than generating work, any leg can re-check another's
+      finding — which is what stops the tower of reviewers at three.</p>
+    </div>
+
+    <h2>Choose your door</h2>
+    <ul class="doors">
+      <li><strong>Builder</strong> — Builder Track: build a tripod around something you made this week.</li>
+      <li><strong>Architect</strong> — Architect Track: why the three checkers must not share blind spots, and what ends the tower.</li>
+      <li><strong>Translator</strong> — Bridge below.</li>
+      <li><strong>Validator</strong> — Gates at the bottom.</li>
+    </ul>
+
+    <h2>The story this comes from</h2>
+    <p>A phase of my AI build machine was done: proven, documented, ready to close out. The closing
+    move was to let the machine inscribe its own proof ledger, which in plain words means writing its
+    own proof into the permanent record of what's been done and shown to work. Once something is in
+    there, it's treated as settled.</p>
+    <p>Before that inscription, an independent reviewer got the raw sources (never the author's
+    summary; the author here was my AI, the one that did the work) and instructions to disbelieve
+    everything. It found three things:</p>
+    <ul>
+      <li>a sentence about to become canon (the official, settled version) that the code's own design
+      contradicted;</li>
+      <li>a headline number, "10 regressions failed" (regressions being tests that make sure old bugs
+      stay fixed), that was really 9 plus a coincidence. That was provable from the AI's own test
+      output, which it had misread;</li>
+      <li>and lines in the proof ledger resting on testimony dressed up as artifacts: somebody's
+      say-so wearing the costume of hard evidence.</li>
+    </ul>
+    <p>All of it got fixed in the two-hour window before the machine made it permanent. Two hours.
+    That's how close the machine came to writing a wrong number into my permanent record as settled
+    fact.</p>
+    <p>Here's the part I want you to see: the reviewer caught the miscount <em>using data the author
+    already had</em>. The blind spot wasn't missing evidence. It was correlated reading: the same mind
+    that wrote the claim read the output expecting the claim. And that isn't only an AI
+    thing. It's the same trap any of us walks into proofreading our own writing: we read what we meant,
+    not what's on the page.</p>
+
+    <h2>Translator Bridge</h2>
+    <p>Let me put it in a classroom.</p>
+    <p>Grading your own class's state-exam practice test: you wrote the study guide, taught the
+    material, and now you're scoring the answers — and every ambiguous answer gets read the way you
+    taught it. A second scorer from another school reads the same answer sheets cold and finds the
+    ones you auto-completed in your head. But even two scorers can share a bias — so the district also
+    runs the sheets through a scantron. Teacher, outside scorer, machine: the teacher has context, the
+    scorer has fresh eyes, the scantron has no eyes at all — and none of them fails the way the others
+    do. Your tripod on uneven ground: two legs always leave an axis to wobble around; three define the
+    plane.</p>
+    <div class="analogy">
+      <p><strong>Where the analogy ends:</strong> the scantron only grades bubbles — it can't tell
+      whether the <em>questions</em> were any good. The machine leg (CI, the automatic checks that run on
+      every change; byte-compares, which compare two files byte for byte; hash checks, which fingerprint
+      a file so any change shows) is incorruptible only about what's encoded. Questions-were-good is the reviewer's job;
+      what-was-I-even-trying-to-teach is the author's. The tripod isn't three copies of one check; it's
+      three different questions, and collapsing them into one leg is how the wobble comes back.</p>
+    </div>
+
+    <h2>Builder Track <span style="font-family:var(--sans);font-size:.7rem;letter-spacing:.1em;color:var(--muted)">(DO FIRST)</span></h2>
+    <p>Try this on something of yours. It's the same three-legged check my AI's work goes through
+    before I trust it.</p>
+    <ol>
+      <li>Take something you finished this week and its "it's done" claim.</li>
+      <li>Leg 1 is you — already spent. Write down the ONE assumption you most relied on without checking.</li>
+      <li>Leg 2: hand the raw work (not your summary — summaries transmit blind spots) to someone or some agent with instructions: "credit for verified findings only, none for praise; recompute, don't read-and-nod."</li>
+      <li>Leg 3: find one machine-checkable fact in the claim — a count, a hash, a diff, a total — and have it recomputed mechanically.</li>
+      <li>Compare the three. Anywhere legs disagree, the disagreement itself is the finding. Notice which leg caught what — it will not be the leg you expected.</li>
+    </ol>
+
+    <h2>Architect Track <span style="font-family:var(--sans);font-size:.7rem;letter-spacing:.1em;color:var(--muted)">(MODEL FIRST)</span></h2>
+    <p><strong>Decorrelation is the mechanism; three is the count that covers the failure modes.</strong>
+    Decorrelation just means the checkers don't share blind spots: when one is wrong, the others aren't
+    wrong in the same way.</p>
+    <ul>
+      <li><strong>The author</strong> — maximum context, correlated blind spots. A wrong assumption lands in the work, the tests, AND the claims, so everything agrees with itself.</li>
+      <li><strong>The independent reviewer</strong> — decorrelated context, inverted incentives (findings, not praise), inverted method (recompute, not reread). Catches what correlation hides. Weakness: a snapshot; sees the work, not the intent's fit to the world.</li>
+      <li><strong>The machine</strong> — CI, byte-compare, blob hashes. Cannot be sweet-talked, never tires. Weakness: grades only what's encoded; green mechanics (every automatic check passing) can carry false prose (the lesson about the made-up draft).</li>
+    </ul>
+    <p>Two rules make the tripod work rather than merely exist:</p>
+    <ol>
+      <li><strong>Findings carry evidence</strong> — the command run, the number recomputed, the line traced. This is the regress terminator: you don't need a reviewer-of-the-reviewer, because verifying evidence is far cheaper than generating work. Any leg can cheaply re-verify another's finding; the asymmetry is what stops the tower of reviewers at three.</li>
+      <li><strong>Review runs before inscription, not after.</strong> Validate before you canonize — the same sequence law as validate-the-math-before-building. A review after the docs are merged is a correction; before, it's a save. That review beat the 9am inscription slot by two hours and that ordering was the whole value.</li>
+    </ol>
+    <p>Bonus finding from the same close, for the systems-minded: my machine's transcription seam (the
+    step that copies file contents out of the AI's instructions and into real files) refused to transcribe its own template, because the
+    template contains the literal marker lines (the special lines that say "content starts here") the
+    seam guards. A system honest enough that it can't quote itself is a system whose guards aren't
+    decorative. Self-reference is where fake rigor usually hides; real rigor jams there, visibly.</p>
+
+    <h2>Validator Gates</h2>
+    <ol class="gates">
+      <li><strong>Gate 1:</strong> Why does handing the reviewer your summary instead of the raw work defeat the purpose?</li>
+      <li><strong>Gate 2:</strong> Name the three legs and one failure mode of each that the other two don't share.</li>
+      <li><strong>Gate 3:</strong> The review found the miscount in the author's own data. What does that tell you about where blind spots live?</li>
+      <li><strong>Gate 4:</strong> Why doesn't the tripod need a fourth leg — what property of findings stops the regress?</li>
+      <li><strong>Gate 5:</strong> "We'll review it after it ships" — what did that sentence just cost, in one word, and why?</li>
+      <li><strong>Gate 6 (own words):</strong> Pick a claim you'll make this month. Name its three legs in advance — who authors, who disbelieves, what machine recomputes.</li>
+    </ol>
+
+    <div class="complete">
+      <p><strong>Lesson complete</strong> — you can now make "done" a claim that three different kinds
+      of checking failed to break. This set of lessons keeps going as my unattended machine grows.</p>
+    </div>
+
+    <nav class="pager">
+      <span style="color:var(--muted)">← Lesson 2: A Convention Without Enforcement Is a Preference</span>
+      <span class="spacer"></span>
+      <span style="color:var(--muted)">Lesson 4: The Second Oracle →</span>
+    </nav>
+
+  </div>
+
+  <footer>
+    <span>Beacon Ministries · b4him.com</span>
+    <span>Built in the open. Fumbling included.</span>
+  </footer>
+
+</div>
+</body>
+</html>
