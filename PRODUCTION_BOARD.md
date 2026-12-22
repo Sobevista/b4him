@@ -1,11 +1,11 @@
 # PRODUCTION BOARD
 
-*Generated 2026-12-15 by `tools/production_board.py` from `production_queue.jsonl`. **Never hand-edit — re-run the generator.** Doctrine: `PRODUCTION_PLAN.md`.*
+*Generated 2026-12-22 by `tools/production_board.py` from `production_queue.jsonl`. **Never hand-edit — re-run the generator.** Doctrine: `PRODUCTION_PLAN.md`.*
 
-**RUNWAY: 9.0 weeks** — healthy  
-*(target 6w · floor 3w · 9 piece(s) at stage ≥ PREVIEWED ÷ 1/week)*
+**RUNWAY: 8.0 weeks** — healthy  
+*(target 6w · floor 3w · 8 piece(s) at stage ≥ PREVIEWED ÷ 1/week)*
 
-22 in the pipeline · 11 published · cadence Tuesday only, hard cap 1 per 7 days
+21 in the pipeline · 12 published · cadence Tuesday only, hard cap 1 per 7 days
 
 *Two lines (`PRODUCTION_PLAN` §3): the **content line** above and below; the **patch line** (0 open, 0 racked) runs outside that cadence — see its own section.*
 
@@ -13,7 +13,7 @@
 
 *RULED and PREVIEWED cover the bytes he saw (`approved_blobs`). These files changed after that, so the piece holds no slot until he rules and previews it again (`PRODUCTION_PLAN` §2: never inherited from a previous yes). A **live** piece listed here means the site no longer serves what he approved.*
 
-- **live** Site patch - Title Case every published heading (D21): lessons/index.html (approved 0b478c9a58de, now bfc0fae4d4c2)
+- **live** Site patch - Title Case every published heading (D21): lessons/index.html (approved 0b478c9a58de, now bc207f7dd959)
 
 ## Redraft owed — Daniel sent these back
 
@@ -33,7 +33,6 @@
 
 | slot | piece | review by | note |
 |---|---|---|---|
-| **2026-12-22** Tue | The Second Oracle - green proves you met your criteria | 2026-12-15 |  |
 | **2026-12-29** Tue | Ask What It Optimised For - archaeology before inheritance | 2026-12-22 |  |
 | **2027-01-05** Tue | Math on the Table - locking parameters before the machine runs | 2026-12-29 |  |
 | **2027-01-12** Tue | Success for Doing Nothing | 2027-01-05 |  |
@@ -45,6 +44,7 @@
 | **2027-02-23** Tue | — *(skip)* — | — | no eligible piece - SLOT SKIPS (recorded, not backfilled) |
 | **2027-03-02** Tue | — *(skip)* — | — | no eligible piece - SLOT SKIPS (recorded, not backfilled) |
 | **2027-03-09** Tue | — *(skip)* — | — | no eligible piece - SLOT SKIPS (recorded, not backfilled) |
+| **2027-03-16** Tue | — *(skip)* — | — | no eligible piece - SLOT SKIPS (recorded, not backfilled) |
 
 ## The patch line
 
@@ -79,8 +79,7 @@
 
 **RULED** (DANIEL) — 0
 
-**PREVIEWED** (DANIEL) — 9
-  - The Second Oracle - green proves you met your criteria · source: `Knowledge_Base/Teaching/Module_13_The_Second_Oracle.md`
+**PREVIEWED** (DANIEL) — 8
   - Ask What It Optimised For - archaeology before inheritance · source: `Knowledge_Base/Teaching/Module_14_Ask_What_It_Optimised_For.md`
   - Math on the Table - locking parameters before the machine runs · source: `Knowledge_Base/Teaching/Module_12_Math_On_The_Table.md`
   - Success for Doing Nothing · source: `Knowledge_Base/Teaching/Module_21_Success_For_Doing_Nothing.md`

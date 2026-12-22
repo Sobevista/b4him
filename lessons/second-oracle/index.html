@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Second Oracle · Lessons · Beacon Ministries</title>
+<meta name="description" content="A green test suite proves you met your criteria, not that your criteria were right. Only someone doing the real task finds the rest — and a red test is a claim about the test.">
+
+<meta property="og:title" content="The Second Oracle: Green Proves You Met Your Criteria, Not That They Were Right">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://b4him.com/lessons/second-oracle/">
+<meta property="og:description" content="A green test suite proves you met your criteria, not that your criteria were right. Only someone doing the real task finds the rest — and a red test is a claim about the test.">
+<meta property="og:site_name" content="Beacon Ministries">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/lesson.css">
+<style>
+  /* the invariant — a structural row, not a closing remark (DECISIONS D18).
+     Page-local, the same block the n8n track uses; every colour comes from the site's token table. */
+  .invariant{
+    margin:2.4rem 0 0; padding:1.2rem 1.4rem; background:var(--navy-900);
+    border-left:2px solid var(--gold); max-width:44rem;
+  }
+  .invariant .label{
+    font-family:var(--sans); font-size:.66rem; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--gold); margin:0 0 .7rem;
+  }
+  .invariant p.rule{
+    margin:0 0 .9rem; font-size:1.14rem; line-height:1.55; color:var(--gold-bright);
+    font-style:italic;
+  }
+  .invariant p.why{margin:0; color:var(--muted); line-height:1.62; font-size:.98rem}
+  .invariant p.why strong{color:var(--ink); font-weight:400}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+   <a class="brand" href="/" aria-label="Beacon Ministries — home">
+    <img class="mark" src="/assets/logo.png" alt="" width="30" height="30" style="border-radius:50%" aria-hidden="true">
+    <span class="wordmark">Beacon Ministries</span>
+   </a>
+    <nav aria-label="Main">
+      <a href="/lessons/" aria-current="page">Lessons</a>
+      <a href="/games/">Games</a>
+      <a href="/videos/">Videos</a>
+      <a href="/writing/">Writing</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about/">About</a>
+    </nav>
+  </header>
+
+  <section class="lesson-hero">
+    <p class="label"><a href="/lessons/" style="color:var(--gold);text-decoration:none">The Unattended Machine</a> · Lesson 4</p>
+    <h1>The Second Oracle: Green Proves You Met Your Criteria, Not That They Were Right</h1>
+    <div class="can-do">
+      <p><strong>What you'll be able to do:</strong> tell "green" (every automatic test passing) apart
+      from "it works." You'll run any build past two judges, which testers call oracles: its author's
+      own test suite (the set of automatic tests written alongside it) AND a second oracle — a real
+      human doing the real task — and know in advance which kinds of defect each one can catch, so a
+      green suite is never mistaken for a finished product. The rule underneath it all, the invariant
+      (the one thing that has to stay true no matter what), is right below.</p>
+    </div>
+  </section>
+
+  <div class="lesson">
+
+    <div class="invariant">
+      <p class="label">The invariant</p>
+      <p class="rule">A green suite proves you met your criteria, not that your criteria were right.
+      Only someone doing the real task can find the rest.</p>
+      <p class="why"><strong>Why it matters:</strong> author-verifier correlation doesn't just mean
+      grading your own answers — it means <em>setting your own questions</em>. A suite's ceiling is
+      exactly its author's understanding, and the person doing the real task collides with everything
+      that understanding left out.</p>
+    </div>
+
+    <h2>Choose your door</h2>
+    <ul class="doors">
+      <li><strong>Builder</strong> — Builder Track: ship one thing to one real user before polishing.</li>
+      <li><strong>Architect</strong> — Architect Track: why the two oracles cannot substitute for each other.</li>
+      <li><strong>Translator</strong> — Bridge below.</li>
+      <li><strong>Validator</strong> — Gates at the bottom.</li>
+    </ul>
+
+    <h2>The story this comes from</h2>
+    <p>My family playtested this one with me, and that turned out to be the whole lesson.</p>
+    <p>An autonomous session of my AI (working mostly on its own, with me ruling on a few calls along the way) built a full
+    <a href="/games/">Space Invaders</a> in a day. Its automated suite ran 22 checks and reported
+    8/8 pass criteria green. Then the real defects got counted, honestly, afterward:</p>
+    <ul>
+      <li>The automated suite found <strong>one</strong>, and it surfaced while triaging (sorting real
+      problems from noise) a <em>false</em> alarm. The tests cried wolf five times.</li>
+      <li>I found <strong>six</strong>, playing the game.</li>
+      <li>My son Lucius found the touch layout: <em>"our hands aren't that big."</em></li>
+      <li>And our youngest playtester, playing Breakout, calibrated the bot ladder's firstTimer tier.
+      The bot ladder is a set of computer players tuned from beginner up, and firstTimer is the one
+      that's supposed to play like a first-timer. The bot's median was 5, and his four scores were 4,
+      4, 5 and 7.</li>
+    </ul>
+    <p><strong>Every behavioural defect was found by a human playing.</strong> The suite guarded what
+    the author (my AI, which wrote both the game and its tests) already understood: the collision fix
+    and every regression, meaning every old bug that's supposed to stay fixed, held perfectly. It had
+    zero purchase on what the author understood <em>wrongly</em>, because the author wrote the
+    criteria too. A dying player rebuilding the entire enemy rack, which deleted the game's core
+    tension, survived a green suite and two playtests. I died once and found it.</p>
+    <p>Two companion laws from the same day. First, a red test (a failing one) is a claim about the
+    test until proven otherwise: 5 of 6 reds were the tests' own bugs, and reflexively "fixing" them
+    would have corrupted working code. Second, a metric that doesn't replicate the user's task doesn't
+    validate it.</p>
+
+    <h2>Translator Bridge</h2>
+    <p>The everyday version I'd give you is spellcheck versus a reader. Spellcheck catches every word you typed wrong — reliably, instantly,
+    and only against the dictionary you gave it. It will never notice that the second paragraph makes
+    no sense, because "makes sense" was never in its criteria. You hand the essay to a reader for that.
+    The reader is slower, unavailable at 2am, and finds exactly the class of problem spellcheck
+    structurally cannot.</p>
+    <div class="analogy">
+      <p><strong>Where the analogy ends:</strong> a reader's feedback can be taste. The playtest defects
+      here were not opinions — the touch controls measured 448 pixels wide on a 921-pixel screen; the
+      child's scores landed within half a point of the bot's median (his 4.5 against its 5). And the second oracle must be someone
+      doing the REAL task, not any warm body: our youngest playtester validated the beginner tier
+      precisely because he <em>was</em> the beginner tier. A colleague skimming your demo is spellcheck
+      with a pulse.</p>
+    </div>
+
+    <h2>Builder Track <span style="font-family:var(--sans);font-size:.7rem;letter-spacing:.1em;color:var(--muted)">(DO FIRST)</span></h2>
+    <ol>
+      <li>Take something you've built that is "done" by its own tests — a doc, a tool, a form, a lesson plan.</li>
+      <li>Put it in front of ONE person from its real audience and watch them use it. Say nothing. Take notes.</li>
+      <li>Split what they found into two columns: defects your checks could have caught, and defects your checks had no category for.</li>
+      <li>The second column is the lesson. For each item, ask: what criterion was I missing — and could I have derived it without watching?</li>
+      <li>When a check of yours goes red, verify the CHECK before changing the work. Count how often the red was the test's own bug.</li>
+    </ol>
+
+    <h2>Architect Track <span style="font-family:var(--sans);font-size:.7rem;letter-spacing:.1em;color:var(--muted)">(MODEL FIRST)</span></h2>
+    <p>Two oracles, orthogonal by construction (built to look in completely different directions):</p>
+    <ol>
+      <li><strong>The suite is a criteria oracle.</strong> It verifies the work against the author's understanding, encoded ahead of time. Its ceiling is exactly that understanding — author-verifier correlation doesn't just mean grading your own answers, it means <em>setting your own questions</em>. Lesson 3's tripod decorrelates the checking (keeps the checkers from sharing blind spots); it cannot decorrelate the criteria if one mind wrote them all.</li>
+      <li><strong>The human doing the real task is an experience oracle.</strong> They don't check criteria; they collide with reality, and reality includes everything you didn't encode. This oracle cannot be delegated to the author, and it cannot be run early enough by imagination — the author simulating a user is the author again.</li>
+      <li><strong>Both directions of error matter.</strong> Green-but-wrong (missing criteria) is caught only by oracle two. Red-but-fine (broken test) is caught only by disciplined triage — a red is a claim about the test until the test is proven sound. 5:1 was the observed ratio of test bugs to real bugs.</li>
+      <li><strong>Calibration closes the loop.</strong> When a simulated user (a bot tier) is anchored against a real human of that tier and their distributions match, the sim earns limited trust — for mechanics, never for experience.</li>
+    </ol>
+
+    <h2>Validator Gates</h2>
+    <ol class="gates">
+      <li><strong>Gate 1:</strong> The suite was green and the criteria were met. Name the class of defect that can still ship.</li>
+      <li><strong>Gate 2:</strong> Why can't the tripod (author / reviewer / machine) fix this on its own?</li>
+      <li><strong>Gate 3:</strong> A test goes red. What is the first thing to verify, and what number from this build justifies that order?</li>
+      <li><strong>Gate 4:</strong> What made our youngest playtester's four games of Breakout <em>evidence</em> rather than anecdote?</li>
+      <li><strong>Gate 5 (own words):</strong> Write the two-oracle rule for something YOU maintain: what your checks verify, who your second oracle is, and what only they can find.</li>
+    </ol>
+
+    <div class="complete">
+      <p><strong>Lesson complete</strong> — you can now say "the suite is green" and "it works" as two
+      different claims, and you know which one you have.</p>
+    </div>
+
+    <nav class="pager">
+      <span style="color:var(--muted)">← Lesson 3: The Tripod</span>
+      <span class="spacer"></span>
+      <span style="color:var(--muted)">Lesson 5: Ask What It Optimised For →</span>
+    </nav>
+
+  </div>
+
+  <footer>
+    <span>Beacon Ministries · b4him.com</span>
+    <span>Built in the open. Fumbling included.</span>
+  </footer>
+
+</div>
+</body>
+</html>
