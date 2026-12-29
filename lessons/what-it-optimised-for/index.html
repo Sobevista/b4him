@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask What It Optimised For · Lessons · Beacon Ministries</title>
+<meta name="description" content="Every inherited design encodes someone else's goal. Dig up what it was tuned for, then drop it or keep it with your own dated reason — never inherit it silently.">
+
+<meta property="og:title" content="Ask What It Optimised For: Archaeology Before Inheritance">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://b4him.com/lessons/what-it-optimised-for/">
+<meta property="og:description" content="Every inherited design encodes someone else's goal. Dig up what it was tuned for, then drop it or keep it with your own dated reason — never inherit it silently.">
+<meta property="og:site_name" content="Beacon Ministries">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/lesson.css">
+<style>
+  /* the invariant — a structural row, not a closing remark (DECISIONS D18).
+     Page-local, the same block the n8n track uses; every colour comes from the site's token table. */
+  .invariant{
+    margin:2.4rem 0 0; padding:1.2rem 1.4rem; background:var(--navy-900);
+    border-left:2px solid var(--gold); max-width:44rem;
+  }
+  .invariant .label{
+    font-family:var(--sans); font-size:.66rem; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--gold); margin:0 0 .7rem;
+  }
+  .invariant p.rule{
+    margin:0 0 .9rem; font-size:1.14rem; line-height:1.55; color:var(--gold-bright);
+    font-style:italic;
+  }
+  .invariant p.why{margin:0; color:var(--muted); line-height:1.62; font-size:.98rem}
+  .invariant p.why strong{color:var(--ink); font-weight:400}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+   <a class="brand" href="/" aria-label="Beacon Ministries — home">
+    <img class="mark" src="/assets/logo.png" alt="" width="30" height="30" style="border-radius:50%" aria-hidden="true">
+    <span class="wordmark">Beacon Ministries</span>
+   </a>
+    <nav aria-label="Main">
+      <a href="/lessons/" aria-current="page">Lessons</a>
+      <a href="/games/">Games</a>
+      <a href="/videos/">Videos</a>
+      <a href="/writing/">Writing</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about/">About</a>
+    </nav>
+  </header>
+
+  <section class="lesson-hero">
+    <p class="label"><a href="/lessons/" style="color:var(--gold);text-decoration:none">The Unattended Machine</a> · Lesson 5</p>
+    <h1>Ask What It Optimised For: Archaeology Before Inheritance</h1>
+    <div class="can-do">
+      <p><strong>What you'll be able to do:</strong> before copying any inherited design — a mechanic,
+      a workflow, a "best practice," a difficulty curve — dig out what the original was actually
+      optimising for, then either reject it or re-adopt it with your OWN justification on the
+      record. The rule underneath it all, the invariant (the one thing that has to stay true no matter
+      what), is right below.</p>
+    </div>
+  </section>
+
+  <div class="lesson">
+
+    <div class="invariant">
+      <p class="label">The invariant</p>
+      <p class="rule">Every inherited design encodes someone else's goal. Recover the goal before you
+      copy the design.</p>
+      <p class="why"><strong>Why it matters:</strong> the design outlives the goal and travels without
+      it — that's what a convention IS: a decision whose reasons have evaporated. Copy it blind and you
+      quietly optimise for a goal you don't share. The only dishonest move is the default one:
+      inheriting silently and calling it authenticity.</p>
+    </div>
+
+    <h2>Choose your door</h2>
+    <ul class="doors">
+      <li><strong>Builder</strong> — Builder Track: audit one convention you follow on autopilot.</li>
+      <li><strong>Architect</strong> — Architect Track: the three findings and the general form.</li>
+      <li><strong>Translator</strong> — Bridge below.</li>
+      <li><strong>Validator</strong> — Gates at the bottom.</li>
+    </ul>
+
+    <h2>The story this comes from</h2>
+    <p>I've been building an arcade with my AI, set up like a ladder of classic games where each game
+    is a rung, one step up from the one before. <a href="/games/">Rung 2 (Space Invaders)</a> shipped
+    two wrong mechanics from confident memory: shields repairing between waves, and a formation that
+    never descended. It flagged no uncertainty, because the AI building it didn't notice it had any.
+    "Authentic" had been treated as something you remember. It is a claim needing a source.</p>
+    <p>That failure bought us a flip in method: rung 3 (Breakout) started with archaeology, digging
+    into how the original machine really worked, before any code got written.</p>
+    <p>The dig paid off right away, three ways:</p>
+    <ol>
+      <li><strong>Breakout has no CPU at all</strong> (no processor, the "brain" chip that runs a program). Discrete TTL logic, meaning a board of simple wired-together chips, roughly a hundred of them. Its colour was cellophane taped over a monochrome CRT (the old black-and-white tube screen) — the same trick Space Invaders used two years <em>later</em>. Later does not mean more evolved.</li>
+      <li><strong>Its difficulty curve was deliberately authored</strong> — speed-ups at hit counts, ball-angle changes — two years before Invaders got a difficulty curve by accident (the CPU speeding up as it had fewer aliens to draw).</li>
+      <li><strong>The finding that reframed the project:</strong> a 1976 arcade credit was engineered to end in about 180 seconds, because the machine earned by the quarter. Most players never cleared one wall. <strong>Arcade difficulty was a business model, tuned by an accountant — and we have no coin slot.</strong> Authentic difficulty is not automatically good difficulty; copying it faithfully means importing a revenue model that no longer exists.</li>
+    </ol>
+    <p>That's the finding I want you to sit with: those old games weren't hard for the player's
+    benefit. They were hard for the cash box.</p>
+    <p>The counterweight matters just as much: I kept Invaders' harsh game-over anyway, to teach my
+    kids to recognise a pattern and work within failure. Same mechanic, entirely different
+    justification, made deliberately and on the record. It's <strong>be intentional with your
+    suffering</strong>, in game form: the losing stays, but now it's there for a reason I chose.
+    <strong>That is what turns an inheritance into a decision.</strong></p>
+
+    <h2>Translator Bridge</h2>
+    <p>You've probably heard some version of the brisket story: for years the ends get cut off the roast because that's how Mom did it — and
+    Mom did it because HER pan was too small. Tracing the practice to its origin dissolves it: you have
+    a bigger pan.</p>
+    <div class="analogy">
+      <p><strong>Where the analogy ends:</strong> the brisket rule was an accident of hardware. The
+      arcade case is sharper — the constraint wasn't an accident, it was <em>somebody else's objective
+      function</em> (the goal a design was tuned to hit), engineered on purpose for a goal you don't share. Inheriting it doesn't just waste
+      brisket; it silently optimises your product for a business model you don't have. And the fix
+      isn't automatic rejection either: I re-adopted the harsh mechanic with my own reason. Archaeology
+      tells you what you're inheriting; the decision is still yours.</p>
+    </div>
+
+    <h2>Builder Track <span style="font-family:var(--sans);font-size:.7rem;letter-spacing:.1em;color:var(--muted)">(DO FIRST)</span></h2>
+    <ol>
+      <li>Pick one thing you do because "that's how it's done" — a report format, a meeting cadence, a pricing convention, a recipe step.</li>
+      <li>Dig: who introduced it, and what were THEY optimising for? (Real sources — a person, a document, a dated constraint. If you can't find the source, write "origin unknown" — that's a finding too.)</li>
+      <li>Ask: does their objective match yours?</li>
+      <li>Rule on it in writing: <strong>drop it</strong>, or <strong>keep it with your own justification and today's date</strong>. "We've always done it" is no longer allowed as the reason.</li>
+      <li>If you catch yourself calling anything "authentic," "standard," or "best practice" — stop and name the source before proceeding. Confidence without a source is exactly how two wrong mechanics shipped.</li>
+    </ol>
+
+    <h2>Architect Track <span style="font-family:var(--sans);font-size:.7rem;letter-spacing:.1em;color:var(--muted)">(MODEL FIRST)</span></h2>
+    <p>The general form, in three moves:</p>
+    <ol>
+      <li><strong>Every inherited design encodes an optimisation target.</strong> Someone tuned it, under constraints, toward a goal. The design outlives the goal and travels without it — that's what a convention IS: a decision whose reasons have evaporated.</li>
+      <li><strong>Archaeology recovers the target.</strong> Research the original constraints (hardware, economics, audience) and what the tuning was FOR, before writing anything. This is the founding law of my whole system — reconstruction drifts, sight doesn't, meaning what you rebuild from memory slowly slides away from the truth, and what you actually go and look at doesn't — applied to design history: your memory of how the original worked is reconstruction, and it drifts precisely where you feel most confident.</li>
+      <li><strong>Then the fork, always explicit:</strong> reject (objectives differ — the coin slot is gone), or re-adopt with your own dated justification (my harsh game-over). Both are honest. The only dishonest move is the default one: inheriting silently and calling it authenticity.</li>
+    </ol>
+    <p>Sequencing note: archaeology is cheap BEFORE building and expensive after — rung 2 shipped its
+    wrong mechanics into a live game that then needed correction; rung 3's dig cost an hour and shaped
+    everything downstream correctly the first time.</p>
+
+    <h2>Validator Gates</h2>
+    <ol class="gates">
+      <li><strong>Gate 1:</strong> Why is "authentic" a claim rather than a property? What does it need to stand?</li>
+      <li><strong>Gate 2:</strong> The 180-second credit: what was that number optimising for, and what breaks when it's copied into a free browser game?</li>
+      <li><strong>Gate 3:</strong> I kept the harsh game-over that the 180-second finding indicted. Why is that not a contradiction?</li>
+      <li><strong>Gate 4:</strong> Where does the founding law "reconstruction drifts, sight doesn't" appear in this lesson, and what plays the role of "sight"?</li>
+      <li><strong>Gate 5 (own words):</strong> name one convention you've inherited, the objective you suspect it encodes, and the check you'd run to find out.</li>
+    </ol>
+
+    <div class="complete">
+      <p><strong>Lesson complete</strong> — you can now meet an inherited design and ask it the one
+      question that dissolves or dignifies it: <em>what were you optimising for?</em></p>
+    </div>
+
+    <nav class="pager">
+      <span style="color:var(--muted)">← Lesson 4: The Second Oracle</span>
+      <span class="spacer"></span>
+      <span style="color:var(--muted)">Lesson 6: Math on the Table →</span>
+    </nav>
+
+  </div>
+
+  <footer>
+    <span>Beacon Ministries · b4him.com</span>
+    <span>Built in the open. Fumbling included.</span>
+  </footer>
+
+</div>
+</body>
+</html>
